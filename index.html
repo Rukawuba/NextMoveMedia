@@ -1,65 +1,90 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css" media="screen"/>
-
-    <title>Next Move Media</title>
-  </head>
-  <body>
-    <header>
-      <h1> Next Move Media</h1>
-    </header>
-
-
-    <nav>
-
-    </nav>
-
-
-
-    <article>
-      <section>
-
-      </section>
-    </article>
-
-    <aside>
-
-    </aside>
-    <footer></footer>
- 
-    <div class='container' id='main'>
-      <h3>Enjoy the now, but make sacrifices that the future you would be happy about</h3>
-        <button id='jokesButton'> Click me for a great joke </button>
-        <ul id='jokes'></ul>
-    
-      <section id="code">
-        <h2> Mission Statement </h2>
-        <p> After playing sports for so long it's easy to attach it to your identity. When retirement comes, its very 
-          easy to feel lost or stuck afterwards. We are looking to help athletes
-          figure out their interests outside of basketball and make the transiton that much easier.
-          Chase your dreams, but we want to let you know its okay to have a life outside of basketball.
-        </p>
-      </section>
-      <hr>
-
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111115">
+  <meta name="description" content="Next Move Media explores basketball, athlete culture, and life beyond the game. Own your story and make your next move.">
+  <title>Next Move Media — The game is just the beginning.</title>
+  <style>
+    :root{--ink:#101014;--ink2:#19191f;--paper:#f8f7f4;--white:#fff;--orange:#f77735;--muted:#8d8b91;--line:#e2dfd9;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}button,a{touch-action:manipulation}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:5px}::selection{background:var(--orange);color:var(--ink)}
+    .shell{max-width:var(--max);width:calc(100% - 80px);margin:0 auto}.top{background:var(--ink);color:#fff}.top .shell{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:12px;line-height:.9;font-weight:900;text-transform:uppercase;letter-spacing:-1.25px;font-size:25px}.mark{width:36px;height:36px;background:var(--orange);display:grid;place-items:center;color:#101014;font-size:24px;letter-spacing:-2px;font-weight:1000;transform:skew(-9deg)}.brand small{display:block;font-size:10px;letter-spacing:4px;margin-top:5px;font-weight:700}.nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700;letter-spacing:.1px}.nav a{color:#d1cfd2;transition:color .2s}.nav a:hover{color:var(--orange)}.nav .nav-cta{color:#fff;border:1px solid #666;padding:12px 16px}.mobile-menu{display:none}
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:#17171b;color:white;min-height:670px;display:flex;align-items:center}.hero:before{content:"";position:absolute;z-index:-2;inset:0;background:url('assets/arena-hero.webp') center 48%/cover no-repeat}.hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.97) 0%,rgba(8,8,12,.88) 24%,rgba(8,8,12,.53) 50%,rgba(8,8,12,.05) 83%),linear-gradient(0deg,rgba(8,8,12,.65),transparent 36%)}.hero .shell{padding:80px 0 115px}.eyebrow{display:flex;gap:10px;align-items:center;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2px}.eyebrow:before{content:"";width:28px;height:3px;background:var(--orange);display:inline-block}.hero h1{font-size:clamp(65px,8.8vw,142px);line-height:.83;letter-spacing:-.085em;font-weight:1000;text-transform:uppercase;margin:27px 0 25px;max-width:820px}.hero h1 span{display:block;color:var(--orange)}.hero-copy{font-size:clamp(17px,1.65vw,21px);line-height:1.5;color:#e3e0e0;max-width:510px;margin:0 0 34px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 23px;font-size:13px;font-weight:800;border:1px solid transparent;letter-spacing:.2px;cursor:pointer;transition:background .2s,color .2s,border .2s}.btn-orange{background:var(--orange);color:var(--ink)}.btn-orange:hover{background:#ff8f58}.btn-line{border-color:#76757b;color:#fff;background:transparent}.btn-line:hover{border-color:white;background:#fff;color:var(--ink)}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-bottom{position:absolute;bottom:24px;left:0;right:0}.hero-bottom .shell{padding:0;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#cbc9c9;font-size:11px;text-transform:uppercase;font-weight:700;letter-spacing:1.5px}.hero-bottom .shell:before{content:"";height:1px;background:#777;flex:1;max-width:90px}.hero-bottom .shell span:first-of-type{flex:1}
+    .ticker{background:var(--orange);color:#121214}.ticker .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:61px;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:1px}.ticker i{font-style:normal;font-weight:300;color:#8d3c1b}
+    section{scroll-margin-top:20px}.editorial{padding:90px 0 80px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:35px}.section-head h2,.about h2{font-size:clamp(43px,5.2vw,72px);line-height:.92;letter-spacing:-.065em;text-transform:uppercase;margin:13px 0 0;font-weight:900}.section-head p{max-width:335px;margin:0;color:#55535a;font-size:16px;line-height:1.55}.filter-bar{display:flex;flex-wrap:wrap;gap:7px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:25px}.filter{cursor:pointer;border:1px solid #d8d5d1;background:transparent;padding:11px 17px;font-size:12px;font-weight:800;white-space:nowrap;transition:all .2s}.filter[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}.filter:hover{border-color:var(--ink)}
+    .stories{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.story{background:#fff;border:1px solid var(--line);min-height:290px;display:flex;flex-direction:column;position:relative;padding:25px 24px 22px;overflow:hidden;transition:transform .18s,box-shadow .18s,border-color .18s}.story:hover{transform:translateY(-3px);box-shadow:0 10px 30px #1010140b;border-color:#bbb}.story.feature{background:var(--ink2);color:white;border-color:var(--ink2)}.story.feature p{color:#ccc}.story.feature .story-kicker{color:#ff9b66}.story.feature .read{color:white;border-top-color:#424147}.story-kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;font-weight:900;color:#a84513;display:flex;align-items:center;gap:5px}.story h3{font-size:clamp(25px,2.6vw,35px);line-height:1.02;letter-spacing:-.045em;margin:22px 0 13px;max-width:340px;font-weight:900}.story p{font-size:15px;line-height:1.55;margin:0 0 24px;color:#5c5b60}.read{margin-top:auto;border:0;border-top:1px solid var(--line);background:none;cursor:pointer;width:100%;text-align:left;padding:15px 0 0;display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:800}.read:after{content:"+";font-size:22px;font-weight:400;line-height:12px;color:var(--orange)}.story[hidden]{display:none}
+    .mission{background:#121217;color:white;padding:78px 0}.mission .shell{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.mission .quote{font-size:clamp(45px,5.6vw,82px);text-transform:uppercase;font-weight:900;letter-spacing:-.07em;line-height:.94;margin:20px 0 0}.mission .quote em{font-style:normal;color:var(--orange)}.about{padding-top:6px}.about h2{font-size:33px;letter-spacing:-.04em;margin:0 0 19px}.about p{color:#c2c0c7;font-size:17px;line-height:1.7;margin:0 0 17px}.about a{display:inline-block;color:var(--orange);font-weight:800;border-bottom:1px solid var(--orange);margin-top:7px;padding-bottom:5px;font-size:14px}
+    footer{background:#0d0d10;color:#fff;padding:28px 0}footer .shell{display:flex;justify-content:space-between;align-items:center;gap:25px}footer small{font-size:12px;color:#96959b}footer .brand{font-size:19px}footer .mark{width:30px;height:30px;font-size:20px}footer .brand small{font-size:8px;letter-spacing:3px}.footer-links{display:flex;gap:20px;font-size:12px;color:#c9c8cc}footer a:hover{color:var(--orange)}
+    dialog{border:0;padding:0;background:var(--paper);color:var(--ink);max-width:700px;width:calc(100% - 30px);max-height:90vh;overflow:auto;box-shadow:0 24px 100px #0006}dialog::backdrop{background:#07070cc9;backdrop-filter:blur(4px)}.dialog-inner{padding:38px 44px}.dialog-close{display:block;margin-left:auto;border:1px solid #ccc;background:transparent;font-size:24px;line-height:1;width:42px;height:42px;cursor:pointer}.dialog-inner h2{font-weight:900;font-size:clamp(31px,4vw,48px);letter-spacing:-.057em;line-height:1.03;margin:12px 0 22px}.dialog-inner p{font-size:17px;line-height:1.7;color:#414047;margin:16px 0}.dialog-inner h3{font-size:20px;letter-spacing:-.025em;margin:25px 0 10px}.dialog-inner .meta{font-size:11px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;color:#a84513}
+    @media(max-width:900px){.shell{width:calc(100% - 48px)}.nav{gap:16px}.hero{min-height:600px}.hero:before{background-position:62% center}.stories{grid-template-columns:repeat(2,1fr)}.mission .shell{gap:35px}.ticker .shell{letter-spacing:.4px;font-size:11px}.story{min-height:265px}}
+    @media(max-width:640px){.shell{width:calc(100% - 36px)}.top .shell{min-height:65px;gap:15px}.brand{font-size:20px}.mark{width:31px;height:31px;font-size:21px}.brand small{font-size:9px;letter-spacing:3px}.nav{gap:13px;font-size:11px}.nav a:not(.nav-cta){display:none}.nav .nav-cta{padding:10px 12px}.hero{min-height:610px;align-items:end}.hero:before{background-position:68% center}.hero:after{background:linear-gradient(0deg,rgba(8,8,12,.98) 0%,rgba(8,8,12,.86) 36%,rgba(8,8,12,.12) 84%),linear-gradient(90deg,rgba(8,8,12,.5),transparent)}.hero .shell{padding:150px 0 68px}.hero h1{font-size:clamp(60px,13.8vw,94px);margin:20px 0 17px}.hero .eyebrow{font-size:10px;letter-spacing:1.3px}.hero-copy{font-size:16px;max-width:370px;margin-bottom:22px}.btn{min-height:46px;padding:0 16px;font-size:12px}.hero-bottom{bottom:17px}.hero-bottom .shell{padding:0;font-size:9px;letter-spacing:.8px}.hero-bottom .shell:before{max-width:24px}.hero-bottom .shell span:last-of-type{display:none}.ticker .shell{min-height:48px;font-size:10px;gap:7px;justify-content:center;white-space:nowrap}.ticker .shell span:last-of-type,.ticker .shell i:last-of-type{display:none}.editorial{padding:55px 0}.section-head{display:block;margin-bottom:24px}.section-head p{margin-top:16px}.filter-bar{gap:6px;padding-bottom:16px;margin-bottom:18px}.filter{padding:9px 11px;font-size:11px}.stories{grid-template-columns:1fr}.story{min-height:230px;padding:23px 21px}.story h3{font-size:32px;margin:16px 0 11px}.story p{margin-bottom:20px}.mission{padding:48px 0}.mission .shell{grid-template-columns:1fr;gap:32px}.mission .quote{font-size:54px}.about h2{font-size:28px}.about p{font-size:16px}.footer-links{display:none}footer .shell{align-items:flex-start;flex-direction:column;gap:15px}.dialog-inner{padding:23px}.dialog-inner p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="shell">
+      <a class="brand" href="#" aria-label="Next Move Media home"><span class="mark" aria-hidden="true">N</span><span>NEXT MOVE<small>MEDIA</small></span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#feed">The Feed</a><a href="#feed" data-nav-filter="basketball">Basketball</a><a href="#feed" data-nav-filter="beyond">Beyond the Game</a><a class="nav-cta" href="#about">Our Mission</a>
+      </nav>
     </div>
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-    <script src="app.js"></script>
-     <!--Axios HTTP  Requests-->
-     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-
-  </body>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="eyebrow">Basketball · Culture · Athlete life</div>
+        <h1 id="hero-title">THE GAME.<br><span>AND BEYOND.</span></h1>
+        <p class="hero-copy">A basketball and athlete media platform for the game, the grind, and every chapter that comes after.</p>
+        <div class="hero-actions"><a class="btn btn-orange" href="#feed">Explore the feed</a><a class="btn btn-line" href="#about">Get to know us</a></div>
+      </div>
+      <div class="hero-bottom"><div class="shell"><span>Own your story. Make your next move.</span><span>Next Move Media</span></div></div>
+    </section>
+    <div class="ticker" aria-label="Coverage areas"><div class="shell"><span>On the court</span><i>✳</i><span>In the culture</span><i>✳</i><span>Beyond the game</span><i>✳</i><span>Built for athletes</span></div></div>
+    <section class="editorial shell" id="feed">
+      <div class="section-head"><div><div class="eyebrow">The feed</div><h2>Stay in the game.</h2></div><p>Perspectives on basketball, building your identity and navigating the real athlete journey.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter editorial stories">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All stories</button><button class="filter" type="button" data-filter="basketball" aria-pressed="false">Basketball</button><button class="filter" type="button" data-filter="culture" aria-pressed="false">Culture</button><button class="filter" type="button" data-filter="beyond" aria-pressed="false">Beyond the game</button>
+      </div>
+      <div class="stories" id="stories">
+        <article class="story feature" data-category="basketball"><div class="story-kicker">Basketball · Game IQ</div><h3>The game within the game.</h3><p>How to watch basketball like a player, not just a fan.</p><button class="read" type="button" data-story="iq" aria-label="Read The game within the game">Read story</button></article>
+        <article class="story" data-category="culture"><div class="story-kicker">Culture · Identity</div><h3>More than the jersey.</h3><p>Why athletes should tell their own stories, on their own terms.</p><button class="read" type="button" data-story="identity" aria-label="Read More than the jersey">Read story</button></article>
+        <article class="story" data-category="beyond"><div class="story-kicker">Beyond the game · Career</div><h3>Plan the next chapter before the final buzzer.</h3><p>A practical starting point for building a life and career outside sport.</p><button class="read" type="button" data-story="career" aria-label="Read Plan the next chapter before the final buzzer">Read story</button></article>
+        <article class="story" data-category="basketball"><div class="story-kicker">Basketball · Development</div><h3>Train with a purpose.</h3><p>Turn film study into intentional skill work and better decisions.</p><button class="read" type="button" data-story="training" aria-label="Read Train with a purpose">Read story</button></article>
+        <article class="story" data-category="culture"><div class="story-kicker">Culture · The journey</div><h3>Basketball speaks every language.</h3><p>The connections, lessons and perspective that come from playing away from home.</p><button class="read" type="button" data-story="global" aria-label="Read Basketball speaks every language">Read story</button></article>
+        <article class="story feature" data-category="beyond"><div class="story-kicker">Beyond the game · Mindset</div><h3>Build a bigger definition of winning.</h3><p>Protect the person behind the performance, without losing your competitive edge.</p><button class="read" type="button" data-story="winning" aria-label="Read Build a bigger definition of winning">Read story</button></article>
+      </div>
+    </section>
+    <section class="mission" id="about">
+      <div class="shell"><div><div class="eyebrow">Our mission</div><h2 class="quote">Your jersey is part of your story. <em>Not all of it.</em></h2></div><div class="about"><h2>Media for the whole athlete.</h2><p>Next Move Media is built around a simple belief: athletes are more than their sport. Basketball brings us together, but our stories run far beyond the hardwood.</p><p>We explore the craft, the culture, the experiences, and the decisions that shape life on and off the court. From the next possession to the next career, we believe the best move is an intentional one.</p><a href="#feed">Explore our stories</a></div></div>
+    </section>
+  </main>
+  <footer><div class="shell"><a class="brand" href="#" aria-label="Next Move Media home"><span class="mark" aria-hidden="true">N</span><span>NEXT MOVE<small>MEDIA</small></span></a><small>© <span id="year">2026</span> Next Move Media. Own your story.</small><nav class="footer-links" aria-label="Footer navigation"><a href="#feed">Stories</a><a href="#about">Our mission</a></nav></div></footer>
+  <dialog id="article-dialog" aria-labelledby="article-title">
+    <div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Close story">×</button><p class="meta" id="article-category"></p><h2 id="article-title"></h2><div id="article-body"></div><button class="btn btn-orange" type="button" id="back-to-feed">Back to the feed</button></div>
+  </dialog>
+  <script>
+    const articles={
+      iq:{category:"Basketball · Game IQ",title:"The game within the game.",paragraphs:["The next time you watch a game, pick one player and follow them when they don't have the ball. Notice where they stand, how they move when a teammate drives, and what they do before a screen is set. The game looks different when you study the decisions that lead to a highlight.","On offense, look for spacing, timing, cuts and the reads that create an advantage. On defense, watch the player one pass away, the weak-side help, and the communication that lets five players move as one.","Try this on your own film: write down three decisions you made before receiving the ball. Identify one habit to improve at your next practice. Basketball IQ grows when observation becomes action."]},
+      identity:{category:"Culture · Identity",title:"More than the jersey.",paragraphs:["A jersey can open doors, but it does not have to define everything about you. Athletes spend years developing a craft, working through uncertainty and performing under pressure. Those experiences are worth sharing whether you are playing your first varsity season or your last professional game.","Your story does not need to look like a highlight reel. Talk about the work nobody sees, the relationships that shaped you and the lessons you learned when things didn't go according to plan.","Start with one question: what would you want someone to know about you if basketball were never mentioned? The answer is a good place to begin building a voice that belongs to you."]},
+      career:{category:"Beyond the game · Career",title:"Plan the next chapter before the final buzzer.",paragraphs:["You don't have to choose between taking your current sport seriously and preparing for the future. The best time to explore your interests is while the game is still giving you access to new people, places and experiences.","Identify a few skills you already possess: discipline, teamwork, communication, coaching, travel or leadership. Then pick one interest outside sports and set aside regular time to learn about it. Make something small, meet someone in the field and ask useful questions.","Keep the process practical. Write a simple plan for the next three months, build relationships without asking for favors, and track what you learn. The goal is not a perfect retirement plan. It's to create options before you need them."]},
+      training:{category:"Basketball · Development",title:"Train with a purpose.",paragraphs:["A productive skill session starts with a question, not a long list of drills. What did your last game reveal? Maybe you hesitated against a closeout, struggled to read the second defender or missed a pass because you picked up your dribble too early.","Choose one situation to recreate. Work on the footwork and decision first, then add a realistic constraint: limited time, a defender, a particular angle or a required read. Keep the session focused enough to recognize improvement.","Finish by recording what worked and what still felt uncomfortable. A purposeful practice is one that connects what you do today with the decisions you'll need to make in your next game."]},
+      global:{category:"Culture · The journey",title:"Basketball speaks every language.",paragraphs:["A new locker room can teach you things far beyond a playbook. Teammates may come from different countries, speak different languages and see the game through different experiences. A shared possession gives everyone a place to start.","Listen before assuming. Learn the local way of communicating, embrace the team's routines and ask questions when you don't understand. The ability to adapt is part of the athlete journey, and it travels with you after the season ends.","Take those relationships seriously. The game is a reason to meet, but the people and perspectives you gain can stay with you long after you leave a city."]},
+      winning:{category:"Beyond the game · Mindset",title:"Build a bigger definition of winning.",paragraphs:["Competing hard and valuing yourself outside a scoreboard aren't opposites. You can care deeply about your performance without making every win or loss a verdict on who you are.","Try defining success in more than one way: did you prepare well, show up for your team, learn something, and make decisions that reflect the person you want to become? Those are standards you can carry into practice, work and relationships.","Enjoy the now, while making sacrifices your future self will appreciate. The next move is not always louder or faster. Sometimes it is simply choosing a direction that matters."]}
+    };
+    const filters=[...document.querySelectorAll(".filter")], cards=[...document.querySelectorAll(".story")];
+    function filter(category){filters.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.filter===category)));cards.forEach(card=>card.hidden=category!=="all"&&card.dataset.category!==category)}
+    filters.forEach(button=>button.addEventListener("click",()=>filter(button.dataset.filter)));
+    document.querySelectorAll("[data-nav-filter]").forEach(link=>link.addEventListener("click",()=>filter(link.dataset.navFilter)));
+    const dialog=document.querySelector("#article-dialog");
+    let originButton=null;
+    document.querySelectorAll("[data-story]").forEach(btn=>btn.addEventListener("click",()=>{const story=articles[btn.dataset.story];if(!story)return;originButton=btn;document.querySelector("#article-category").textContent=story.category;document.querySelector("#article-title").textContent=story.title;const body=document.querySelector("#article-body");body.replaceChildren(...story.paragraphs.map(value=>{const p=document.createElement("p");p.textContent=value;return p}));dialog.showModal();document.body.style.overflow="hidden";dialog.scrollTop=0;dialog.querySelector(".dialog-close").focus()}));
+    dialog.querySelector(".dialog-close").addEventListener("click",()=>dialog.close());
+    document.querySelector("#back-to-feed").addEventListener("click",()=>dialog.close());
+    dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+    dialog.addEventListener("close",()=>{document.body.style.overflow="";if(originButton)originButton.focus()});
+    document.querySelector("#year").textContent=new Date().getFullYear();
+  </script>
+</body>
 </html>
