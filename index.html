@@ -20,14 +20,16 @@
     @media(max-width:900px){.shell{width:calc(100% - 48px)}.nav{gap:16px}.hero{min-height:600px}.hero:before{background-position:62% center}.stories{grid-template-columns:repeat(2,1fr)}.mission .shell{gap:35px}.ticker .shell{letter-spacing:.4px;font-size:11px}.story{min-height:265px}}
     @media(max-width:640px){.shell{width:calc(100% - 36px)}.top .shell{min-height:65px;gap:15px}.brand{font-size:20px}.mark{width:31px;height:31px;font-size:21px}.brand small{font-size:9px;letter-spacing:3px}.nav{gap:13px;font-size:11px}.nav a:not(.nav-cta){display:none}.nav .nav-cta{padding:10px 12px}.hero{min-height:610px;align-items:end}.hero:before{background-position:68% center}.hero:after{background:linear-gradient(0deg,rgba(8,8,12,.98) 0%,rgba(8,8,12,.86) 36%,rgba(8,8,12,.12) 84%),linear-gradient(90deg,rgba(8,8,12,.5),transparent)}.hero .shell{padding:150px 0 68px}.hero h1{font-size:clamp(60px,13.8vw,94px);margin:20px 0 17px}.hero .eyebrow{font-size:10px;letter-spacing:1.3px}.hero-copy{font-size:16px;max-width:370px;margin-bottom:22px}.btn{min-height:46px;padding:0 16px;font-size:12px}.hero-bottom{bottom:17px}.hero-bottom .shell{padding:0;font-size:9px;letter-spacing:.8px}.hero-bottom .shell:before{max-width:24px}.hero-bottom .shell span:last-of-type{display:none}.ticker .shell{min-height:48px;font-size:10px;gap:7px;justify-content:center;white-space:nowrap}.ticker .shell span:last-of-type,.ticker .shell i:last-of-type{display:none}.editorial{padding:55px 0}.section-head{display:block;margin-bottom:24px}.section-head p{margin-top:16px}.filter-bar{gap:6px;padding-bottom:16px;margin-bottom:18px}.filter{padding:9px 11px;font-size:11px}.stories{grid-template-columns:1fr}.story{min-height:230px;padding:23px 21px}.story h3{font-size:32px;margin:16px 0 11px}.story p{margin-bottom:20px}.mission{padding:48px 0}.mission .shell{grid-template-columns:1fr;gap:32px}.mission .quote{font-size:54px}.about h2{font-size:28px}.about p{font-size:16px}.footer-links{display:none}footer .shell{align-items:flex-start;flex-direction:column;gap:15px}.dialog-inner{padding:23px}.dialog-inner p{font-size:16px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-  </style>
+  
+    .daily-brief{background:#15151a;color:#f5f4ef;padding:65px 0}.daily-brief .section-head{align-items:center;margin-bottom:24px}.daily-brief .section-head h2{font-size:clamp(38px,5vw,65px);color:#fff}.daily-brief .section-head p{color:#c5c4cb}.brief-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}.brief-date{font-weight:800;color:#ff8c4b;font-size:14px;text-transform:uppercase;letter-spacing:.07em}.brief-select{background:#27272d;color:#fff;border:1px solid #56545d;padding:11px 13px;font:inherit;max-width:100%}.brief-headline{font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.035em;margin:0 0 10px;max-width:950px}.brief-summary{color:#c7c5cd;line-height:1.65;margin:0 0 26px;max-width:850px}.brief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#424149;border:1px solid #424149}.brief-item{background:#1d1d23;padding:25px;min-width:0}.brief-item .brief-label{font-size:13px;color:#ff995d;font-weight:800}.brief-item h3{font-size:24px;line-height:1.15;letter-spacing:-.035em;margin:12px 0}.brief-item p{color:#dedce1;font-size:16px;line-height:1.55;margin:9px 0}.brief-item .why{color:#bcbac3;font-size:15px}.brief-item a{display:inline-block;color:#ff995d;font-size:14px;font-weight:700;margin-top:10px;text-decoration:underline;overflow-wrap:anywhere}.brief-note{font-size:13px;color:#aaa8b0;margin-top:20px}@media(max-width:640px){.daily-brief{padding:44px 0}.brief-grid{grid-template-columns:1fr}.brief-item{padding:20px}.daily-brief .section-head p{margin-top:12px}.brief-select{width:100%}}
+</style>
 </head>
 <body>
   <header class="top">
     <div class="shell">
       <a class="brand" href="#" aria-label="Next Move Media home"><span class="mark" aria-hidden="true">N</span><span>NEXT MOVE<small>MEDIA</small></span></a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="#feed">The Feed</a><a href="#feed" data-nav-filter="basketball">Basketball</a><a href="#feed" data-nav-filter="beyond">Beyond the Game</a><a class="nav-cta" href="#about">Our Mission</a>
+        <a href="#daily-brief">Daily Brief</a><a href="#feed">The Feed</a><a href="#feed" data-nav-filter="basketball">Basketball</a><a href="#feed" data-nav-filter="beyond">Beyond the Game</a><a class="nav-cta" href="#about">Our Mission</a>
       </nav>
     </div>
   </header>
@@ -42,7 +44,14 @@
       <div class="hero-bottom"><div class="shell"><span>Own your story. Make your next move.</span><span>Next Move Media</span></div></div>
     </section>
     <div class="ticker" aria-label="Coverage areas"><div class="shell"><span>On the court</span><i>✳</i><span>In the culture</span><i>✳</i><span>Beyond the game</span><i>✳</i><span>Built for athletes</span></div></div>
-    <section class="editorial shell" id="feed">
+    
+    <section class="daily-brief" id="daily-brief">
+      <div class="shell"><div class="section-head"><div><div class="eyebrow">Next Move Media</div><h2>Daily basketball brief.</h2></div><p>Verified results, key stories and games to watch. A global perspective on the game.</p></div>
+      <div class="brief-top"><div class="brief-date" id="brief-date"></div><label>Previous editions <select class="brief-select" id="brief-edition" aria-label="Choose a daily brief"></select></label></div>
+      <h3 class="brief-headline" id="brief-headline"></h3><p class="brief-summary" id="brief-summary"></p>
+      <div class="brief-grid" id="brief-grid"></div><p class="brief-note">Reported facts are linked to their sources. Game times and fixtures can change. Editorial takeaways are Next Move Media analysis.</p></div>
+    </section>
+<section class="editorial shell" id="feed">
       <div class="section-head"><div><div class="eyebrow">The feed</div><h2>Stay in the game.</h2></div><p>Perspectives on basketball, building your identity and navigating the real athlete journey.</p></div>
       <div class="filter-bar" role="group" aria-label="Filter editorial stories">
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All stories</button><button class="filter" type="button" data-filter="basketball" aria-pressed="false">Basketball</button><button class="filter" type="button" data-filter="culture" aria-pressed="false">Culture</button><button class="filter" type="button" data-filter="beyond" aria-pressed="false">Beyond the game</button>
@@ -64,7 +73,75 @@
   <dialog id="article-dialog" aria-labelledby="article-title">
     <div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Close story">×</button><p class="meta" id="article-category"></p><h2 id="article-title"></h2><div id="article-body"></div><button class="btn btn-orange" type="button" id="back-to-feed">Back to the feed</button></div>
   </dialog>
+  <script id="brief-data" type="application/json">
+{
+  "version": 1,
+  "issues": [
+    {
+      "date": "2026-12-22",
+      "headline": "Lakers keep rolling, Iowa wins on the glass & EuroLeague Round 19",
+      "summary": "A quick look at the latest verified games and matchups to watch, from the NBA to college hoops and Europe.",
+      "stories": [
+        {
+          "label": "NBA · Dec. 21",
+          "title": "Lakers 109, Pacers 108",
+          "body": "Luka Dončić scored 39 points as Los Angeles won its fifth straight game. Walker Kessler contributed 17 points and 20 rebounds.",
+          "why": "Study late-game defensive possessions: Los Angeles held Indiana scoreless in the final stretch.",
+          "source": "Reuters · Dec. 22",
+          "url": "https://www.reuters.com/sports/nba-roundup-luka-doncic-scores-39-lakers-slip-past-pacers--flm-2026-12-22/"
+        },
+        {
+          "label": "College · Men's basketball",
+          "title": "Iowa 75, Alabama 69",
+          "body": "Iowa used a 40–26 rebounding advantage to defeat Alabama, with Cooper Koch scoring 18.",
+          "why": "Watch how offensive rebounding and second-chance opportunities shape close games.",
+          "source": "Big Ten Men's Basketball · Dec. 21 (highlights)",
+          "url": "https://www.youtube.com/watch?v=FiEWfKG2rAQ"
+        },
+        {
+          "label": "College · Women's basketball",
+          "title": "South Carolina extends unbeaten start",
+          "body": "The Gamecocks beat Notre Dame 114–81 at the Players Era Women's Showcase, improving to 15–0. Agot Makeer led South Carolina with 23.",
+          "why": "A deep rotation and balanced attack are worth studying for coaches building team offense.",
+          "source": "Reuters · Dec. 21",
+          "url": "https://www.reuters.com/sports/womens-college-basketball-no-1-south-carolina-crushes-no-5-notre-dame--flm-2026-12-21/"
+        },
+        {
+          "label": "College · Men's basketball",
+          "title": "Santa Clara snaps its skid",
+          "body": "Santa Clara defeated Boise State 83–75 on Monday. Brad Longcor III recorded 24 points, and the Broncos ended a three-game losing streak.",
+          "why": "Pay attention to how a second-half run shifted control of the game.",
+          "source": "San Francisco Chronicle · Dec. 22",
+          "url": "https://www.sfchronicle.com/sports/college/article/college-basketball-roundup-santa-clara-men-win-22592600.php"
+        },
+        {
+          "label": "EuroLeague · Scheduled games",
+          "title": "Round 19: Europe's big matchups",
+          "body": "Tuesday's scheduled slate includes Virtus Bologna vs. Real Madrid, Bayern Munich vs. Olympiacos and ASVEL vs. Barcelona. These are previews, not final results.",
+          "why": "A chance to study half-court execution and ball-screen coverage at the European club level.",
+          "source": "EuroLeague · Official schedule",
+          "url": "https://www.euroleaguebasketball.com/en/games/euroleague/season/2026-27/round/19"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <script>
+
+    (() => {
+      const archive=JSON.parse(document.getElementById("brief-data").textContent);
+      const issues=archive.issues.filter(i=>/^\d{4}-\d{2}-\d{2}$/.test(i.date)&&Array.isArray(i.stories)).sort((a,b)=>b.date.localeCompare(a.date));
+      const sel=document.getElementById("brief-edition");
+      const fmt=date=>new Intl.DateTimeFormat("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T12:00:00Z"));
+      const make=(tag,value,cls)=>{const n=document.createElement(tag);n.textContent=value||"";if(cls)n.className=cls;return n;};
+      for(const i of issues){const o=make("option",fmt(i.date));o.value=i.date;sel.append(o);}
+      function render(i){if(!i)return;document.getElementById("brief-date").textContent=fmt(i.date);document.getElementById("brief-headline").textContent=i.headline;document.getElementById("brief-summary").textContent=i.summary;const grid=document.getElementById("brief-grid");grid.replaceChildren();
+        for(const s of i.stories){const art=make("article","","brief-item");art.append(make("div",s.label,"brief-label"),make("h3",s.title),make("p",s.body),make("p",s.why?"Why it matters: "+s.why:"","why"));try{const u=new URL(s.url);if(u.protocol==="https:"){const a=make("a",s.source||"Read source");a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";art.append(a);}}catch{}grid.append(art);}
+      }
+      sel.addEventListener("change",()=>render(issues.find(i=>i.date===sel.value)));render(issues[0]);
+    })();
+
     const articles={
       iq:{category:"Basketball · Game IQ",title:"The game within the game.",paragraphs:["The next time you watch a game, pick one player and follow them when they don't have the ball. Notice where they stand, how they move when a teammate drives, and what they do before a screen is set. The game looks different when you study the decisions that lead to a highlight.","On offense, look for spacing, timing, cuts and the reads that create an advantage. On defense, watch the player one pass away, the weak-side help, and the communication that lets five players move as one.","Try this on your own film: write down three decisions you made before receiving the ball. Identify one habit to improve at your next practice. Basketball IQ grows when observation becomes action."]},
       identity:{category:"Culture · Identity",title:"More than the jersey.",paragraphs:["A jersey can open doors, but it does not have to define everything about you. Athletes spend years developing a craft, working through uncertainty and performing under pressure. Those experiences are worth sharing whether you are playing your first varsity season or your last professional game.","Your story does not need to look like a highlight reel. Talk about the work nobody sees, the relationships that shaped you and the lessons you learned when things didn't go according to plan.","Start with one question: what would you want someone to know about you if basketball were never mentioned? The answer is a good place to begin building a voice that belongs to you."]},
