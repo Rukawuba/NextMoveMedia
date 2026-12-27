@@ -22,6 +22,10 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
   
     .daily-brief{background:#15151a;color:#f5f4ef;padding:65px 0}.daily-brief .section-head{align-items:center;margin-bottom:24px}.daily-brief .section-head h2{font-size:clamp(38px,5vw,65px);color:#fff}.daily-brief .section-head p{color:#c5c4cb}.brief-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}.brief-date{font-weight:800;color:#ff8c4b;font-size:14px;text-transform:uppercase;letter-spacing:.07em}.brief-select{background:#27272d;color:#fff;border:1px solid #56545d;padding:11px 13px;font:inherit;max-width:100%}.brief-headline{font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.035em;margin:0 0 10px;max-width:950px}.brief-summary{color:#c7c5cd;line-height:1.65;margin:0 0 26px;max-width:850px}.brief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#424149;border:1px solid #424149}.brief-item{background:#1d1d23;padding:25px;min-width:0}.brief-item .brief-label{font-size:13px;color:#ff995d;font-weight:800}.brief-item h3{font-size:24px;line-height:1.15;letter-spacing:-.035em;margin:12px 0}.brief-item p{color:#dedce1;font-size:16px;line-height:1.55;margin:9px 0}.brief-item .why{color:#bcbac3;font-size:15px}.brief-item a{display:inline-block;color:#ff995d;font-size:14px;font-weight:700;margin-top:10px;text-decoration:underline;overflow-wrap:anywhere}.brief-note{font-size:13px;color:#aaa8b0;margin-top:20px}@media(max-width:640px){.daily-brief{padding:44px 0}.brief-grid{grid-template-columns:1fr}.brief-item{padding:20px}.daily-brief .section-head p{margin-top:12px}.brief-select{width:100%}}
+
+    .newsletter-signup{margin:28px 0 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:30px;background:#222228;border:1px solid #44434d;border-left:5px solid var(--orange)}
+    .newsletter-signup .eyebrow{color:#ff995d;letter-spacing:1.6px}.newsletter-signup h3{font-size:clamp(26px,3vw,38px);line-height:1.05;letter-spacing:-.045em;margin:10px 0;font-weight:900}.newsletter-signup p{color:#d0cdd4;line-height:1.5;margin:0;font-size:16px}.newsletter-form label.email-label{display:block;color:#eee;font-size:14px;font-weight:700;margin:0 0 8px}.newsletter-row{display:flex;gap:8px}.newsletter-row input{min-width:0;flex:1;background:#fff;color:#111;border:1px solid #888;padding:13px;font:inherit;border-radius:0}.newsletter-row .btn{flex-shrink:0}.newsletter-row .btn:disabled{opacity:.6;cursor:wait}.newsletter-row input:focus-visible,.newsletter-form input[type=checkbox]:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.newsletter-consent{display:flex;align-items:flex-start;gap:9px;margin:12px 0;font-size:14px;color:#dbd9de;line-height:1.4}.newsletter-consent input{accent-color:var(--orange);margin-top:2px;width:17px;height:17px;flex-shrink:0}.newsletter-form .newsletter-note{font-size:13px;color:#bcb9c2}.newsletter-status{font-size:14px!important;margin:12px 0 0!important;color:#ffa879!important;font-weight:700}.newsletter-preview-link{display:inline-block;color:#ff995d;text-decoration:underline;font-size:14px;margin-top:13px;font-weight:800}.newsletter-trap{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}.newsletter-signup:target{scroll-margin-top:20px} @media(max-width:760px){.newsletter-signup{grid-template-columns:1fr;gap:20px;padding:23px 18px}.newsletter-row{flex-wrap:wrap}.newsletter-row input{flex-basis:100%;min-height:48px}.newsletter-row .btn{width:100%}}
+
 </style>
 </head>
 <body>
@@ -29,7 +33,7 @@
     <div class="shell">
       <a class="brand" href="#" aria-label="Next Move Media home"><span class="mark" aria-hidden="true">N</span><span>NEXT MOVE<small>MEDIA</small></span></a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="#daily-brief">Daily Brief</a><a href="#feed">The Feed</a><a href="#feed" data-nav-filter="basketball">Basketball</a><a href="#feed" data-nav-filter="beyond">Beyond the Game</a><a class="nav-cta" href="#about">Our Mission</a>
+        <a href="#daily-brief">Daily Brief</a><a href="#feed">The Feed</a><a href="#feed" data-nav-filter="basketball">Basketball</a><a href="#feed" data-nav-filter="beyond">Beyond the Game</a><a class="nav-cta" href="#newsletter">Get the Brief</a>
       </nav>
     </div>
   </header>
@@ -39,7 +43,7 @@
         <div class="eyebrow">Basketball · Culture · Athlete life</div>
         <h1 id="hero-title">THE GAME.<br><span>AND BEYOND.</span></h1>
         <p class="hero-copy">A basketball and athlete media platform for the game, the grind, and every chapter that comes after.</p>
-        <div class="hero-actions"><a class="btn btn-orange" href="#daily-brief">Read today’s brief</a><a class="btn btn-line" href="#about">Get to know us</a></div>
+        <div class="hero-actions"><a class="btn btn-orange" href="#daily-brief">Read today’s brief</a><a class="btn btn-line" href="#newsletter">Join the newsletter</a></div>
       </div>
       <div class="hero-bottom"><div class="shell"><span>Own your story. Make your next move.</span><span>Next Move Media</span></div></div>
     </section>
@@ -47,6 +51,18 @@
     
     <section class="daily-brief" id="daily-brief">
       <div class="shell"><div class="section-head"><div><div class="eyebrow">Next Move Media</div><h2>Daily basketball brief.</h2></div><p>Verified results, key stories and games to watch. A global perspective on the game.</p></div>
+      
+      <div class="newsletter-signup" id="newsletter">
+        <div><div class="eyebrow">The newsletter</div><h3>Stay ahead of the game.</h3><p>Global basketball news, results and a player’s perspective — straight to your inbox when the newsletter launches.</p><a class="newsletter-preview-link" href="/newsletter.html">Preview the email edition</a></div>
+        <form id="newsletter-form" class="newsletter-form">
+          <label class="email-label" for="newsletter-email">Your email</label>
+          <div class="newsletter-row"><input id="newsletter-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required><button class="btn btn-orange" type="submit">Join the list</button></div>
+          <label class="newsletter-consent"><input name="consent" type="checkbox" required> I want to receive the daily basketball brief from Next Move Media.</label>
+          <div class="newsletter-trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <p class="newsletter-note">Free to join. Email delivery is coming soon; you'll be asked to confirm your subscription before receiving editions.</p>
+          <p id="newsletter-status" class="newsletter-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
       <div class="brief-top"><div class="brief-date" id="brief-date"></div><label>Previous editions <select class="brief-select" id="brief-edition" aria-label="Choose a daily brief"></select></label></div>
       <h3 class="brief-headline" id="brief-headline"></h3><p class="brief-summary" id="brief-summary"></p>
       <div class="brief-grid" id="brief-grid"></div><p class="brief-note">Reported facts are linked to their sources. Game times and fixtures can change. Editorial takeaways are Next Move Media analysis.</p></div>
@@ -435,6 +451,8 @@
 }
   </script>
   <script>
+
+    (()=>{const form=document.querySelector('#newsletter-form');if(!form)return;const status=document.querySelector('#newsletter-status');const button=form.querySelector('button');form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;button.disabled=true;button.textContent='Joining…';status.textContent='';const d=new FormData(form);try{const res=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:d.get('email'),consent:d.get('consent')==='on',website:d.get('website')||''})});const data=await res.json();if(!res.ok)throw new Error(data.error||'Please try again later.');status.textContent='Request received. You’ll be asked to confirm before email delivery starts.';form.reset();}catch(err){status.textContent=err.message==='Failed to fetch'?'Unable to connect. Please try again.':err.message;}finally{button.disabled=false;button.textContent='Join the list';}});})();
 
     (() => {
       const archive=JSON.parse(document.getElementById("brief-data").textContent);
